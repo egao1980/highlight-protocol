@@ -1,7 +1,7 @@
 (defsystem "highlight-protocol"
   :version "0.1.0"
   :description "Build-time syntax highlighting: lexers to (class . text) tokens, HTML spans and a light / dark stylesheet (stack-highlight)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "html-protocol" "0.1.1")
                (:version "css-protocol" "0.1.0"))
